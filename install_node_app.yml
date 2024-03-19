@@ -1,6 +1,8 @@
 ---
 - name: Deploy Nodejs App
   hosts: all
+  vars:
+    content: "Hello world!"
   tasks:
 
   - name: Make sure webapp dir exists
